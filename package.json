@@ -1,0 +1,38 @@
+{
+    "name": "wdio-boilerplate",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "WebDriverIO boilerplate for web automation testing",
+    "scripts": {
+        "wdio": "wdio run config/wdio.browser.conf.ts",
+        "wdio-headed": "HEADLESS=false wdio run config/wdio.browser.conf.ts",
+        "lint": "eslint . --ext .ts",
+        "lint:fix": "eslint . --ext .ts --fix",
+        "format": "prettier --write '**/*.ts'"
+    },
+    "dependencies": {
+        "dotenv": "^16.4.5"
+    },
+    "devDependencies": {
+        "@eslint/eslintrc": "^3.1.0",
+        "@eslint/js": "^9.10.0",
+        "@types/node": "^22.5.5",
+        "@typescript-eslint/eslint-plugin": "^8.5.0",
+        "@typescript-eslint/parser": "^8.5.0",
+        "@wdio/cli": "^9.8.0",
+        "@wdio/globals": "^9.8.0",
+        "@wdio/local-runner": "^9.8.0",
+        "@wdio/mocha-framework": "^9.8.0",
+        "@wdio/spec-reporter": "^9.8.0",
+        "@wdio/types": "^9.8.0",
+        "eslint": "^9.10.0",
+        "eslint-config-prettier": "^9.1.0",
+        "eslint-plugin-prettier": "^5.2.1",
+        "eslint-plugin-wdio": "^9.0.8",
+        "expect-webdriverio": "^5.0.3",
+        "prettier": "^3.3.3",
+        "tsx": "^4.19.1",
+        "typescript": "^5.6.2",
+        "webdriverio": "^9.8.0"
+    }
+}
